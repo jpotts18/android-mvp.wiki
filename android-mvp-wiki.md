@@ -1,2 +1,0 @@
-If anyone want to have look at Diagramatic representation of Branch 4 Explanation:
-![diagram by RajuSE](https://github.com/RajuSE/android-mvp/blob/4-list-activity-view-retrofit2/architecture_diagram/MVP_code_walkthrough_Simple.png)
